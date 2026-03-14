@@ -1,0 +1,130 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+.top-header{
+background:#333;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.page-wrapper{
+display:flex;
+gap:40px;
+padding:40px;
+}
+
+.sidebar{
+width:260px;
+}
+
+.profile-card{
+background:white;
+padding:25px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* دائرة YA */
+
+.avatar{
+width:110px;
+height:110px;
+background:#e6e6e6;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:40px;
+font-weight:bold;
+color:#555;
+margin:0 auto 15px auto;
+}
+
+.role{
+color:#666;
+}
+
+.contact-box{
+margin-top:20px;
+}
+
+.social a{
+text-decoration:none;
+margin:10px;
+font-size:20px;
+color:black;
+}
+
+.main-content{
+flex:1;
+background:white;
+padding:25px;
+border-radius:10px;
+}
+
+/* الفورم مثل مثال الدكتور */
+
+.contact-form{
+margin-top:20px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.contact-form input{
+padding:8px;
+width:100%;
+}
+
+.contact-form textarea{
+height:120px;
+padding:8px;
+width:100%;
+}
+
+.submit-btn{
+background:#333;
+color:white;
+border:none;
+padding:10px 25px;
+cursor:pointer;
+width:120px;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+.schedule-table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.schedule-table th{
+background:#7b4bb7;
+color:white;
+padding:10px;
+}
+
+.schedule-table td{
+border:1px solid #ddd;
+padding:10px;
+text-align:center;
+}
